@@ -1,6 +1,6 @@
 # V2Ray Sub - Stitch Iran
 
-**Updated:** 2026-12-05 23:42 UTC
+**Updated:** 2026-12-06 05:15 UTC
 **Total:** 300 (Iran-optimized, TCP-tested) | **GPT-GEMINI:** 93 US/CA VLESS Reality
 
 ## Subscription Links
@@ -21,32 +21,32 @@
 
 ## Countries (Main)
 - 🇺🇸 `US`: 203
-- 🇩🇪 `DE`: 27
+- 🇩🇪 `DE`: 28
 - 🇳🇱 `NL`: 20
 - 🇬🇧 `GB`: 15
 - 🇫🇮 `FI`: 7
 - 🇹🇷 `TR`: 5
-- 🇨🇭 `CH`: 4
 - 🇵🇱 `PL`: 4
+- 🇨🇭 `CH`: 4
 - 🇸🇬 `SG`: 4
-- 🇨🇦 `CA`: 3
 - 🇫🇷 `FR`: 2
+- 🇪🇸 `ES`: 2
 - 🇬🇷 `GR`: 2
 - 🇹🇼 `TW`: 2
 - 🇷🇺 `RU`: 1
-- 🇪🇸 `ES`: 1
+- 🇨🇦 `CA`: 1
 
 ## GPT-GEMINI Countries (Strict US/CA VLESS Reality)
-- 🇺🇸 `US`: 52
+- 🇺🇸 `US`: 47
+- 🇩🇪 `DE`: 14
 - 🇳🇱 `NL`: 12
-- 🇩🇪 `DE`: 8
 - 🇫🇮 `FI`: 4
-- 🇸🇬 `SG`: 4
-- 🇨🇭 `CH`: 2
+- 🇸🇬 `SG`: 3
 - 🇵🇱 `PL`: 2
+- 🇨🇭 `CH`: 2
 - 🇹🇷 `TR`: 2
 - 🇨🇦 `CA`: 1
-- 🇫🇷 `FR`: 1
+- 🇯🇵 `JP`: 1
 
 ---
 Auto-updated every 6 hours. Iran + GPT strict US/CA.
