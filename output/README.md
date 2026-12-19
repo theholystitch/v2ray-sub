@@ -1,7 +1,7 @@
 # V2Ray Sub - Stitch Iran
 
-**Updated:** 2026-12-19 16:23 UTC
-**Total:** 300 (Iran-optimized, TCP-tested) | **GPT-GEMINI:** 72 US/CA VLESS Reality
+**Updated:** 2026-12-19 20:47 UTC
+**Total:** 300 (Iran-optimized, TCP-tested) | **GPT-GEMINI:** 74 US/CA VLESS Reality
 
 ## Subscription Links
 - **Main (Iran - Trojan Fastly + Reality):** `https://raw.githubusercontent.com/theholystitch/v2ray-sub/main/output/sub.txt`
@@ -15,38 +15,38 @@
 - GPT-GEMINI: ONLY US/CA VLESS Reality `port 443` `xtls-rprx-vision` with real geo `ipapi.co` (no HU->US wrong flag, no Trojan)
 
 ## Protocols (Main)
-- `VLESS`: 150
-- `SS`: 92
-- `TROJAN`: 58
+- `VLESS`: 159
+- `SS`: 82
+- `TROJAN`: 59
 
 ## Countries (Main)
-- 🇺🇸 `US`: 163
-- 🇩🇪 `DE`: 24
-- 🇫🇮 `FI`: 19
+- 🇺🇸 `US`: 178
+- 🇩🇪 `DE`: 21
+- 🇫🇮 `FI`: 16
 - 🇳🇱 `NL`: 16
-- 🇹🇷 `TR`: 13
-- 🇬🇧 `GB`: 11
-- 🇸🇬 `SG`: 10
-- 🇷🇺 `RU`: 10
+- 🇬🇧 `GB`: 12
+- 🇹🇷 `TR`: 12
+- 🇸🇬 `SG`: 9
 - 🇫🇷 `FR`: 9
-- 🇪🇪 `EE`: 6
+- 🇷🇺 `RU`: 6
 - 🇯🇵 `JP`: 5
-- 🇱🇺 `LU`: 5
+- 🇪🇪 `EE`: 5
 - 🇨🇭 `CH`: 3
 - 🇦🇺 `AU`: 3
+- 🇱🇺 `LU`: 2
 - 🇬🇷 `GR`: 1
 
 ## GPT-GEMINI Countries (Strict US/CA VLESS Reality)
-- 🇺🇸 `US`: 27
+- 🇺🇸 `US`: 30
 - 🇩🇪 `DE`: 10
 - 🇳🇱 `NL`: 7
 - 🇹🇷 `TR`: 6
-- 🇫🇮 `FI`: 5
 - 🇫🇷 `FR`: 4
+- 🇫🇮 `FI`: 4
 - 🇸🇬 `SG`: 4
 - 🇯🇵 `JP`: 3
 - 🇪🇪 `EE`: 2
-- 🇱🇺 `LU`: 2
+- 🇨🇭 `CH`: 1
 
 ---
 Auto-updated every 6 hours. Iran + GPT strict US/CA.
