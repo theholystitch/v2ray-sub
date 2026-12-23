@@ -1,7 +1,7 @@
 # V2Ray Sub - Stitch Iran
 
-**Updated:** 2026-12-23 12:57 UTC
-**Total:** 300 (Iran-optimized, TCP-tested) | **GPT-GEMINI:** 83 US/CA VLESS Reality
+**Updated:** 2026-12-23 22:29 UTC
+**Total:** 300 (Iran-optimized, TCP-tested) | **GPT-GEMINI:** 75 US/CA VLESS Reality
 
 ## Subscription Links
 - **Main (Iran - Trojan Fastly + Reality):** `https://raw.githubusercontent.com/theholystitch/v2ray-sub/main/output/sub.txt`
@@ -20,33 +20,33 @@
 - `TROJAN`: 52
 
 ## Countries (Main)
-- 🇺🇸 `US`: 160
-- 🇩🇪 `DE`: 34
-- 🇹🇷 `TR`: 21
-- 🇫🇮 `FI`: 17
-- 🇳🇱 `NL`: 14
-- 🇬🇧 `GB`: 9
-- 🇸🇬 `SG`: 9
-- 🇷🇺 `RU`: 5
-- 🇰🇷 `KR`: 5
-- 🇸🇪 `SE`: 5
-- 🇯🇵 `JP`: 4
-- 🇫🇷 `FR`: 4
-- 🇱🇺 `LU`: 3
-- 🇬🇷 `GR`: 3
-- 🇦🇺 `AU`: 3
+- 🇺🇸 `US`: 186
+- 🇩🇪 `DE`: 23
+- 🇫🇮 `FI`: 16
+- 🇸🇬 `SG`: 11
+- 🇳🇱 `NL`: 11
+- 🇰🇷 `KR`: 9
+- 🇬🇧 `GB`: 8
+- 🇮🇹 `IT`: 6
+- 🇹🇷 `TR`: 6
+- 🇯🇵 `JP`: 5
+- 🇷🇺 `RU`: 4
+- 🇸🇪 `SE`: 4
+- 🇬🇷 `GR`: 2
+- 🇰🇿 `KZ`: 2
+- 🇱🇺 `LU`: 2
 
 ## GPT-GEMINI Countries (Strict US/CA VLESS Reality)
-- 🇺🇸 `US`: 26
-- 🇩🇪 `DE`: 15
-- 🇹🇷 `TR`: 9
-- 🇳🇱 `NL`: 6
-- 🇸🇬 `SG`: 6
-- 🇫🇮 `FI`: 5
-- 🇯🇵 `JP`: 4
-- 🇰🇷 `KR`: 4
+- 🇺🇸 `US`: 23
+- 🇩🇪 `DE`: 10
+- 🇳🇱 `NL`: 7
+- 🇫🇮 `FI`: 7
+- 🇸🇬 `SG`: 7
+- 🇰🇷 `KR`: 5
+- 🇯🇵 `JP`: 3
+- 🇹🇷 `TR`: 3
 - 🇸🇪 `SE`: 2
-- 🇫🇷 `FR`: 1
+- 🇮🇹 `IT`: 2
 
 ---
 Auto-updated every 6 hours. Iran + GPT strict US/CA.
